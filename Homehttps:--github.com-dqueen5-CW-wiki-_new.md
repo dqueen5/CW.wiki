@@ -1,5 +1,6 @@
 Welcome to the CW wiki!
 
-Welcome to the SampleWiki wiki!
-Hello World!!!
-[Next Page](Hoge)
+|header1|header2|header3|
+|:--|--:|:--:|
+|align left|align right|align center|
+|a|b|c|
